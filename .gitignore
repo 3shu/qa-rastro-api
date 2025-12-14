@@ -1,0 +1,36 @@
+# Logs directory
+target/
+*.log
+
+# Maven
+.m2/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test-output/
+allure-results/
+cucumber-reports/
+
+# Serenity
+.serenity/
+
+# SonarQube
+.sonar/

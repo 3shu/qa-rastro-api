@@ -1,0 +1,9 @@
+scenario,username,email,password,firstName,lastName,expectedStatus,description
+happy_path_admin,admin_test,admin@test.com,Admin123!,Admin,User,201,Valid admin registration
+happy_path_analyst,analyst_test,analyst@test.com,Analyst123!,Analyst,User,201,Valid analyst registration
+invalid_email,test_user,invalid-email,Test123!,Test,User,400,Invalid email format
+missing_password,test_user2,test2@test.com,,Test2,User,400,Missing password
+weak_password,test_user3,test3@test.com,123,Test3,User,400,Weak password
+duplicate_email,admin_test,admin@test.com,Admin123!,Admin,Duplicate,409,Duplicate email
+sql_injection,'; DROP TABLE--,sql@test.com,Test123!,SQL,Injection,400,SQL injection attempt
+xss_attack,<script>,xss@test.com,Test123!,XSS,Attack,400,XSS attack attempt
